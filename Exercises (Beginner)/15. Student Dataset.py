@@ -15,7 +15,7 @@ print(avg_subject)
 print(np.argmax(avg_subject) + 1)
 
 print(len(avg_students[avg_students >= 8]))
-student_bool = np.any(student_dataset > 5, axis=1) #Return True if there is at least one element in row satisfy the condition
+student_bool = np.any(student_dataset < 5, axis=1) #Return True if there is at least one element in row satisfy the condition
 
 print(np.count_nonzero(student_bool))
 # To count True and False values in a NumPy array, the most efficient methods use np.count_nonzero() or np.sum().Because Python treats True as 1 and False as 0, mathematical functions can count them directly.

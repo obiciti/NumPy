@@ -24,7 +24,7 @@ five = np.count_nonzero(dice == 5)
 print(f"Roll a 5: {five}; Probability: {five/size}")
 
 six = np.count_nonzero(dice == 6)
-print(f"Roll a 6: {one}; Probability: {six/size}")
+print(f"Roll a 6: {six}; Probability: {six/size}")
 
 values, counts = np.unique(dice, return_counts=True) #Return a tuple with a list of single values and a list of its following counts
 print(f"Most appeared face is {values[counts.argmax()]} with {max(counts)} counts.")
